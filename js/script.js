@@ -12,8 +12,8 @@ async function go(id) {
   clearInterval(fireTimer);
   clearTimeout(typeTimer);
   const old = $(".scene.on");
-  const out = old.animate({ opacity: [1, 0], translate: ["0 0", "0 -18px"] },
-    { duration: 500, easing: "ease-in-out", fill: "forwards" });
+  const out = old.animate({ opacity: [1, 0], filter: ["blur(0px)", "blur(10px)"], scale: [1, 1.04] },
+    { duration: 700, easing: "ease-in-out", fill: "forwards" });
   await out.finished;
   old.classList.remove("on");
   out.cancel();
