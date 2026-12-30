@@ -27,7 +27,6 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 #typed span{opacity:0;transition:opacity .5s}
 #typed span.seen{opacity:1}
 #music{position:fixed;right:14px;top:calc(14px + env(safe-area-inset-top));z-index:5;background:#ffffff1a;border:1px solid #ffdbe544;border-radius:30px;padding:8px 14px;font-size:.85rem;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.moon{width:90px;height:90px;border-radius:50%;box-shadow:-20px 12px 0 var(--blush);transform:translate(16px,-10px) rotate(-10deg);filter:drop-shadow(0 0 18px #ffdbe5aa)}
 .cake{width:250px;margin-top:40px}
 #candles{display:flex;justify-content:center;gap:12px;height:80px;align-items:flex-end}
 .candle{width:32px;height:80px;background:none;border:0;position:relative}
@@ -52,3 +51,13 @@ li{padding:0 0 24px 22px;position:relative}
 li::before{content:"♥";position:absolute;left:-7px;color:var(--rose)}
 li b{display:block;color:var(--gold)}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important}}
+
+/* ---------- Her photo ---------- */
+.arch{width:min(280px,76vw,36svh);aspect-ratio:4/5;flex:none;border-radius:999px 999px 18px 18px;border:1px solid var(--gold);padding:7px;box-shadow:0 0 60px #ff7eb366,0 24px 50px #1a031899}
+.arch img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.arch.tall{width:min(250px,70vw,30svh);aspect-ratio:3/4}
+.arch.tall img{object-position:50% 85%}
+.scene.on .arch img{animation:develop 2.8s cubic-bezier(.22,1,.36,1) both}
+@keyframes develop{from{opacity:0;filter:blur(18px) brightness(1.6);clip-path:inset(100% 0 0 0 round 999px 999px 12px 12px)}to{opacity:1;filter:none;clip-path:inset(0 0 0 0 round 999px 999px 12px 12px)}}
+#s-open{gap:14px}
+#s-open h1{font-size:clamp(2.8rem,12vw,4.4rem)}
